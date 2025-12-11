@@ -37,7 +37,7 @@ local blastButton       = createButton(60,  "Void Scp: OFF")
 local mildButton        = createButton(110, "MILD MODE SCP: OFF")
 local espButton         = createButton(160, "ESP Scp: OFF")
 local lookingCamButton  = createButton(210, "Looking Cam Scp: OFF")
-local antiRaycastButton = createButton(260, "Anti SCP Raycast: OFF")
+local antiRaycastButton = createButton(260, "Anti SCP Raycast Beta: OFF")
 
 -- Variáveis
 local flingOn, blastOn, mildOn, espOn, lookingCamOn, antiRaycastOn = false,false,false,false,false,false
@@ -186,7 +186,7 @@ end)
 
 antiRaycastButton.MouseButton1Click:Connect(function()
 	antiRaycastOn = not antiRaycastOn
-	antiRaycastButton.Text = "Anti SCP Raycast: "..(antiRaycastOn and "ON" or "OFF")
+	antiRaycastButton.Text = "Anti SCP Raycast Beta: "..(antiRaycastOn and "ON" or "OFF")
 	antiRaycastButton.BackgroundColor3 = antiRaycastOn and Color3.fromRGB(220,20,20) or Color3.fromRGB(50,50,50)
 end)
 
